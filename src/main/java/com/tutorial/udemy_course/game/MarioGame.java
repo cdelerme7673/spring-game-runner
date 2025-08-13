@@ -1,5 +1,10 @@
 package com.tutorial.udemy_course.game;
 
+import org.springframework.context.annotation.Primary;
+import org.springframework.stereotype.Component;
+
+@Component
+@Primary
 public class MarioGame implements GamingConsole {
     @Override
     public void up() { System.out.println("Mario Game Up"); }

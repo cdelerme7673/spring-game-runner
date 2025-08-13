@@ -1,5 +1,8 @@
 package com.tutorial.udemy_course.game;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class PacManGame implements GamingConsole{
     @Override
     public void up() { System.out.println("PacMan Game Up"); }

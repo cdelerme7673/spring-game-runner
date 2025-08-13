@@ -1,9 +1,14 @@
 package com.tutorial.udemy_course.game;
 
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+
+@Component
 public class GameRunnner {
     GamingConsole game;
 
-    public GameRunnner(GamingConsole game) {
+    // Constructore depebdency injection
+    public GameRunnner(@Qualifier("SuperContraGameQ") GamingConsole game) {
         this.game = game;
     }
 
