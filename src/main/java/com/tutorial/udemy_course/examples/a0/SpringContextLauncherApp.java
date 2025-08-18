@@ -8,9 +8,9 @@ import java.util.Arrays;
 
 @Configuration
 @ComponentScan
-public class SimpleSpringLauncerApp {
+public class SpringContextLauncherApp {
     public static void main(String[] args) {
-        try(var context = new AnnotationConfigApplicationContext(SimpleSpringLauncerApp.class)){
+        try(var context = new AnnotationConfigApplicationContext(SpringContextLauncherApp.class)){
             Arrays.stream(context.getBeanDefinitionNames()).forEach(System.out::println);
         }
     }
